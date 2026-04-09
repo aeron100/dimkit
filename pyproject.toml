@@ -9,7 +9,7 @@ description = "A unified dimensionality reduction toolkit with a consistent skle
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
-authors = [{ name = "dimkit contributors" }]
+authors = [{ name = "Aeron Zentner" }]
 keywords = [
     "dimensionality-reduction",
     "machine-learning",
@@ -55,8 +55,8 @@ dev = [
 all = ["dimkit[umap,plot,deep,phate]"]
 
 [project.urls]
-Homepage = "https://github.com/example/dimkit"
-Issues = "https://github.com/example/dimkit/issues"
+Homepage = "https://github.com/aeron100/dimkit"
+Issues = "https://github.com/aeron100/dimkit/issues"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
